@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Landing page</title>
+    <link rel="shortcut icon" href="Logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <section style="background-image: url(Background.jpeg)!important;">
+        <div class="navbar0"
+            style="background-color: #251d19de; height: 80px; position: fixed; top: 0; z-index: 1000; width: 100%; height: 90px;">
+            <header class="d-flex flex-wrap justify-content-center">
+                <a href="/"
+                    class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+                    <img class="d-block mx-auto mb-4" src="Logo.png" alt="" width="100" height="90"
+                        style="margin-left: 20px !important;">
+                    <span class="fs-4"
+                        style="position:relative; bottom:10px; color:bisque !important; font-weight: bold; font-size: 35px !important;">Guru
+                        Darshini</span>
+                </a>
+                <ul class="nav-links0"
+                    style="list-style-type:none; display:flex; flex-wrap:wrap; gap:20px; align-items:center; margin-bottom:20px; padding:0; color: aliceblue;">
+                    <li class="nav-item"><a href="#Home" class="nav-link" aria-current="page">Home</a></li>
+                    <li class="nav-item"><a href="#About" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#Menu" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="#Gallery" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="#carouselExampleInterval" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                    <li class="nav-item"><button class="theme-toogle" style="margin-right:10px; opacity: 50%;"
+                            id="theme-toggle">
+                            <img src="day-and-night.svg" id="theme-icon" style="height: 30px; padding:2px;" width="30px"
+                                alt="Toggle Theme">
+                        </button></li>
+                </ul>
+            </header>
+        </div>
+        <!-- Hero Section -->
+        <div class="px-4 py-5 my-5 text-center" id="Home" style="height: 800px; margin: 0px !important;">
+            <img class="d-block mx-auto mb-4" src="Logo.png" alt="Guru Darshini" width="300" height="300"
+                style="margin-top: 80px;">
+            <h1 class="display-5 fw-bold text-body-emphasis" style="color: chocolate !important;">Guru Darshini</h1>
+            <div class="col-lg-6 mx-auto">
+                <p class="lead mb-4" style="color: aliceblue;">Where Tradition Meets Innovation
+                    Experience the finest French cuisine crafted with passion, using locally sourced ingredients and
+                    time-honored techniques by our award-winning chefs..</p>
+                <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+                    <a href="#contact"><button type="button" class="btn btn-primary btn-lg px-4 gap-3"
+                            style="background-color: darkgoldenrod;">Reserve A Table</button></a>
+                    <a href="#Menu"><button type="button" class="btn btn-outline-secondary btn-lg px-4"
+                            style="color: chocolate;">View Our
+                            Menu</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <div class="row flex-lg-row-reverse align-items-center g-5 py-5" id="About"
+        style="margin: 0px; background-color: #251D19;">
+        <div class="col-10 col-sm-8 col-lg-6"> <img src="Restaurant_image.jpeg" class="d-block mx-lg-auto img-fluid"
+                alt="Bootstrap Themes" width="700" height="500" loading="lazy" style="border-radius: 40px;"> </div>
+        <div class="col-lg-6">
+            <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3" style="color: chocolate !important;">Flavours
+                Behind The Journey Of Guru Darshini</h1>
+            <p class="lead" style="color: antiquewhite;">Founded in 1998 by Master Chef Dharshan, Guru Darshini
+                brings the authentic flavors of French gastronomy to your table. Trained in the finest Indian
+                kitchens, Chef Dharshan combines classical techniques with innovative presentations to create
+                unforgettable dining experiences.
+
+                We source our ingredients from local farmers and artisans, ensuring every dish celebrates the seasons
+                and supports our community. Our passion is to transport you to the heart of Home-Made with every bite.
+
+            </p>
+
+        </div>
+    </div>
+
+    <!-- Menu Section -->
+    <section
+        style="width:100%; background-color:#1b1b1b; padding:60px 20px; font-family:Arial, sans-serif; color:#f5f5f5; border-top:1px solid #333; box-sizing:border-box; overflow-x:hidden;"
+        id="Menu">
+        <div style="max-width:1200px; margin:auto; text-align:center;">
+            <h2 style="font-size:50px; color:chocolate; font-weight: bold; margin-bottom:40px;">Our Menu</h2>
+
+            <!-- Gallery Container -->
+            <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px; box-sizing:border-box;">
+
+                <!-- Dish 1 -->
+                <div
+                    style="flex:1 1 300px; max-width:370px; border-radius:10px; overflow:hidden; background-color:#2a2a2a; box-shadow:0 4px 12px rgba(0,0,0,0.6); cursor:pointer; transition:transform 0.3s ease;">
+                    <div style="overflow:hidden;">
+                        <img src="Dosa_Img.png" alt="Dish 1"
+                            style="width:100%; height:250px; object-fit:cover; display:block; transition:transform 0.4s ease;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="padding:15px; background-color: #251D19;">
+                        <h3 style="font-size:18px; color:#fff; margin:5px 0;">Dosa</h3>
+                        <p style="font-size:15px; color:#bbb; margin:0;">₹80</p>
+                    </div>
+                </div>
+
+                <!-- Dish 2 -->
+                <div
+                    style="flex:1 1 300px; max-width:370px; border-radius:10px; overflow:hidden; background-color:#2a2a2a; box-shadow:0 4px 12px rgba(0,0,0,0.6); cursor:pointer; transition:transform 0.3s ease;">
+                    <div style="overflow:hidden;">
+                        <img src="Idly_Img.png" alt="Dish 2"
+                            style="width:100%; height:250px; object-fit:cover; display:block; transition:transform 0.4s ease;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="padding:15px; background-color: #251D19;">
+                        <h3 style="font-size:18px; color:#fff; margin:5px 0;">Idly</h3>
+                        <p style="font-size:15px; color:#bbb; margin:0;">₹70</p>
+                    </div>
+                </div>
+
+                <!-- Dish 3 -->
+                <div
+                    style="flex:1 1 300px; max-width:370px; border-radius:10px; overflow:hidden; background-color:#2a2a2a; box-shadow:0 4px 12px rgba(0,0,0,0.6); cursor:pointer; transition:transform 0.3s ease;">
+                    <div style="overflow:hidden;">
+                        <img src="Vada_Img.png" alt="Dish 3"
+                            style="width:100%; height:250px; object-fit:cover; display:block; transition:transform 0.4s ease;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="padding:15px; background-color: #251D19;">
+                        <h3 style="font-size:18px; color:#fff; margin:5px 0;">Vada</h3>
+                        <p style="font-size:15px; color:#bbb; margin:0;">₹70</p>
+                    </div>
+                </div>
+
+                <!-- Dish 4 -->
+                <div
+                    style="flex:1 1 300px; max-width:370px; border-radius:10px; overflow:hidden; background-color:#2a2a2a; box-shadow:0 4px 12px rgba(0,0,0,0.6); cursor:pointer; transition:transform 0.3s ease;">
+                    <div style="overflow:hidden;">
+                        <img src="Uttappam_Img.png" alt="Dish 4"
+                            style="width:100%; height:250px; object-fit:cover; display:block; transition:transform 0.4s ease;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="padding:15px; background-color: #251D19;">
+                        <h3 style="font-size:18px; color:#fff; margin:5px 0;">Uttappam</h3>
+                        <p style="font-size:15px; color:#bbb; margin:0;">₹85</p>
+                    </div>
+                </div>
+
+                <!-- Dish 5 -->
+                <div
+                    style="flex:1 1 300px; max-width:370px; border-radius:10px; overflow:hidden; background-color:#2a2a2a; box-shadow:0 4px 12px rgba(0,0,0,0.6); cursor:pointer; transition:transform 0.3s ease;">
+                    <div style="overflow:hidden;">
+                        <img src="Samber.png" alt="Dish 5"
+                            style="width:100%; height:250px; object-fit:cover; display:block; transition:transform 0.4s ease;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="padding:15px; background-color: #251D19;">
+                        <h3 style="font-size:18px; color:#fff; margin:5px 0;">Samber</h3>
+                        <p style="font-size:15px; color:#bbb; margin:0;">₹60</p>
+                    </div>
+                </div>
+
+                <!-- Dish 6 -->
+                <div
+                    style="flex:1 1 300px; max-width:370px; border-radius:10px; overflow:hidden; background-color:#2a2a2a; box-shadow:0 4px 12px rgba(0,0,0,0.6); cursor:pointer; transition:transform 0.3s ease;">
+                    <div style="overflow:hidden;">
+                        <img src="Pulihora.png" alt="Dish 6"
+                            style="width:100%; height:250px; object-fit:cover; display:block; transition:transform 0.4s ease;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'">
+                    </div>
+                    <div style="padding:15px; background-color: #251D19;">
+                        <h3 style="font-size:18px; color:#fff; margin:5px 0;">Pulihora(Tamarind Rice)</h3>
+                        <p style="font-size:15px; color:#bbb; margin:0;">₹75</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <div style="max-width:1200px; margin:auto; text-align:center;" id="Gallery">
+        <h2 style="font-size:32px; color:#ffffff; margin-bottom:50px; letter-spacing:1px;">🍽️ Our Signature Dishes</h2>
+
+        <!-- Gallery Grid -->
+        <div id="gallery-container"
+            style="display:grid; grid-template-columns:repeat(3, 1fr); gap:30px; justify-items:center;">
+
+            <!-- Grid Card Template -->
+            <div onclick="openLightbox(0)">
+                <div style="overflow:hidden;">
+                    <img src="Gallery_Images_1.png" alt="Grilled Salmon"
+                        style="width:100%; height:250px; object-fit:cover; transition:transform 0.4s ease;"
+                        onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+                </div>
+
+            </div>
+
+            <div onclick="openLightbox(1)">
+                <div style="overflow:hidden;">
+                    <img src="Gallery_Images_2.png" alt="Pasta Alfredo"
+                        style="width:100%; height:250px; object-fit:cover; transition:transform 0.4s ease;"
+                        onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+                </div>
+
+            </div>
+
+            <div onclick="openLightbox(2)">
+                <div style="overflow:hidden;">
+                    <img src="Gallery_images_3.png" alt="Margherita Pizza"
+                        style="width:100%; height:250px; object-fit:cover; transition:transform 0.4s ease;"
+                        onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+                </div>
+
+            </div>
+
+            <div onclick="openLightbox(3)">
+                <div style="overflow:hidden;">
+                    <img src="Gallery_images_4.png" alt="Steak Deluxe"
+                        style="width:100%; height:250px; object-fit:cover; transition:transform 0.4s ease;"
+                        onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+                </div>
+
+            </div>
+
+            <div onclick="openLightbox(4)">
+                <div style="overflow:hidden;">
+                    <img src="Gallery_images_5.png" alt="Tandoori Chicken"
+                        style="width:100%; height:250px; object-fit:cover; transition:transform 0.4s ease;"
+                        onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+                </div>
+
+            </div>
+
+            <div onclick="openLightbox(5)">
+                <div style="overflow:hidden;">
+                    <img src="Gallery_images_6.png" alt="Veggie Delight"
+                        style="width:100%; height:250px; object-fit:cover; transition:transform 0.4s ease;"
+                        onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+                </div>
+
+            </div>
+
+            <div onclick="openLightbox(6)">
+                <div style="overflow:hidden;">
+                    <img src="Gallery_images_7.png" alt="Seafood Platter"
+                        style="width:100%; height:250px; object-fit:cover; transition:transform 0.4s ease;"
+                        onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+                </div>
+
+            </div>
+
+            <div onclick="openLightbox(7)">
+                <div style="overflow:hidden;">
+                    <img src="Gallery_images_8.png" alt="Chicken Wrap"
+                        style="width:100%; height:250px; object-fit:cover; transition:transform 0.4s ease;"
+                        onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+                </div>
+
+            </div>
+
+            <div onclick="openLightbox(8)">
+                <div style="overflow:hidden;">
+                    <img src="Gallery_images_9.png" alt="Chocolate Lava Cake"
+                        style="width:100%; height:250px; object-fit:cover; transition:transform 0.4s ease;"
+                        onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div id="lightbox"
+        style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.95); text-align:center;">
+        <span onclick="closeLightbox()"
+            style="position:absolute; top:20px; right:30px; color:#fff; font-size:35px; font-weight:bold; cursor:pointer;">&times;</span>
+        <button onclick="changeSlide(-1)"
+            style="position:absolute; top:50%; left:40px; transform:translateY(-50%); background:none; border:none; color:#fff; font-size:40px; cursor:pointer;">❮</button>
+        <img id="lightbox-img" src="" alt="Full Image"
+            style="max-width:85%; max-height:75%; margin-top:60px; border-radius:10px; box-shadow:0 4px 20px rgba(0,0,0,0.8); transition:opacity 0.3s ease;">
+        <button onclick="changeSlide(1)"
+            style="position:absolute; top:50%; right:40px; transform:translateY(-50%); background:none; border:none; color:#fff; font-size:40px; cursor:pointer;">❯</button>
+        <!-- <p id="lightbox-caption" style="color:#ccc; margin-top:25px; font-size:18px;"></p> -->
+    </div><br><br><br>
+
+    <!-- Testimonials(Crousal) -->
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel" style="opacity: 100%;">
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="10000">
+                <img src="Testimonial-1.jpeg" class="d-block w-100" alt="Google Review-1">
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="Testimonial-2.jpeg" class="d-block w-100" alt="Google Review-2">
+            </div>
+            <div class="carousel-item">
+                <img src="Testimonial-3.jpeg" class="d-block w-100" alt="Google Review-3">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div><br><br><br>
+    <!-- Contact Information -->
+    <section id="contact" style="background-color: #251D19; margin: 0px !important;">
+        <div>
+            <div class="contact_information_h">
+                <h2 class="contact_information_h2" style="color: chocolate; font-weight: bold; font-size: 50px;">RESERVE
+                    YOUR TABLE</h2>
+                <p style="color: bisque;">Experience unforgettable dining - book your reservation today</p>
+            </div>
+            <div style="margin: 50px; display: flex;">
+                <div style="width: 800px;">
+                    <div>
+                        <h3 style="color: antiquewhite;">Contact Information</h3>
+                        <div>
+                            <div style="display: flex;">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-map-pin h-6 w-6 text-primary">
+                                    <path
+                                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                    </path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <div style="color: antiquewhite;">
+                                    <h4 class="font-semibold mb-1">Address</h4>
+                                    <p class="text-muted-foreground">Road no:- 3<br>Jayanagar<br>Bangalore, Karnataka 560041</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4" style="display: flex;">
+                                <div style="color: cyan;"
+                                    class="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-phone h-6 w-6 text-accent">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1" style="color: antiquewhite;">Phone</h4><a
+                                        href="tel:+911234567890"
+                                        class="text-muted-foreground hover:text-primary transition-colors"
+                                        style="color: antiquewhite;">+91 1234567890
+                                        </a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4" style="display: flex; color: cyan;">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-secondary/30 flex items-center justify-center flex-shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        class="lucide lucide-mail h-6 w-6 text-secondary-foreground">
+                                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                    </svg>
+                                </div>
+                                <div style="color: antiquewhite;">
+                                    <h4 class="font-semibold mb-1" style="color: antiquewhite;">Email</h4><a
+                                        style="color: antiquewhite;" href="mailto:hotelgurudarshin@gmail.com"
+                                        class="text-muted-foreground hover:text-primary transition-colors">hotelgurudarshin@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4" style="color: antiquewhite; display: flex;">
+                                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0"
+                                    style="color: aqua;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-clock h-6 w-6 text-primary">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">Opening Hours</h4>
+                                    <div class="text-muted-foreground space-y-1">
+                                        <p>Tuesday - Thursday: 5:00 PM - 10:00 PM</p>
+                                        <p>Friday - Saturday: 5:00 PM - 11:00 PM</p>
+                                        <p>Sunday: 4:00 PM - 9:00 PM</p>
+                                        <p class="font-semibold text-foreground">Closed Mondays</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <iframe style="border-radius: 5%; margin-top: 20px;"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16424.151928280287!2d76.62568506774768!3d12.313457031382677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baf7a9b6b4695e9%3A0xdc30d6fe9b995364!2sGURU%20DARSHINI%20-DOSA%20PALACE!5e0!3m2!1sen!2sin!4v1761498351514!5m2!1sen!2sin"
+                                    width="500" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </div>
+                            <div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    style="margin-left: 200px; background-color: rgba(222, 184, 135, 0); border-radius: 10px; width: 800px;">
+                    <div class="bg-card p-8 rounded-2xl shadow-xl" style="color: antiquewhite;">
+                        <h3 class="text-2xl font-serif font-semibold mb-6">Make a Reservation</h3>
+                        <form class="space-y-4" novalidate="">
+                            <div><label for="name" class="block text-sm font-medium mb-2">Full Name *</label> <br><input
+                                    type="text"
+                                    style="border-radius: 15px; background-color: #251d19c7; color: antiquewhite; width: 500px;"
+                                    class="flex h-10 w-full rounded-md border bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm border-destructive"
+                                    id="name" name="name" placeholder="John Doe" required="" aria-invalid="true"
+                                    value="" aria-describedby="name-error">
+                                <p id="name-error" class="text-sm text-destructive mt-1">Name must be at least 2
+                                    characters</p>
+                            </div>
+                            <div><label for="email" class="block text-sm font-medium mb-2">Email Address
+                                    *</label><br><input type="email"
+                                    style="border-radius: 15px; background-color: #251d19c7; color: antiquewhite; width: 500px;"
+                                    class="flex h-10 w-full rounded-md border bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm border-destructive"
+                                    id="email" name="email" placeholder="john@example.com" required=""
+                                    aria-invalid="true" value="" aria-describedby="email-error">
+                                <p id="email-error" class="text-sm text-destructive mt-1">Please enter a valid email
+                                    address</p>
+                            </div>
+                            <div><label for="phone" class="block text-sm font-medium mb-2">Phone Number *</label>
+                                <br><input type="tel"
+                                    style="border-radius: 15px; background-color: #251d19c7; color: antiquewhite; width: 500px;"
+                                    class="flex h-10 w-full rounded-md border bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm border-destructive"
+                                    id="phone" name="phone" placeholder="(415) 555-1234" required="" aria-invalid="true"
+                                    value="" aria-describedby="phone-error">
+                                <p id="phone-error" class="text-sm text-destructive mt-1">Phone number must be at least
+                                    10 digits</p>
+                            </div>
+                            <div class="grid sm:grid-cols-3 gap-4" style="display: flex;">
+                                <div><label for="guests" class="block text-sm font-medium mb-2">Guests
+                                        *</label><br><input type="number"
+                                        style="border-radius: 15px; background-color: #251d19c7; color: antiquewhite; width: 150px; "
+                                        class="flex h-10 w-full rounded-md border bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm border-destructive"
+                                        id="guests" name="guests" min="1" max="20" placeholder="2" required=""
+                                        aria-invalid="true" value="" aria-describedby="guests-error">
+                                    <p id="guests-error" class="text-sm text-destructive mt-1">Number of guests must be
+                                        between 1 and 20</p>
+                                </div>
+                                <div><label for="date" class="block text-sm font-medium mb-2">Date *</label><input
+                                        type="date"
+                                        style="border-radius: 15px; background-color: #251d19c7; color: antiquewhite;"
+                                        class="flex h-10 w-full rounded-md border bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm border-destructive"
+                                        id="date" name="date" min="2025-10-26" required="" aria-invalid="true" value=""
+                                        aria-describedby="date-error">
+                                    <p id="date-error" class="text-sm text-destructive mt-1">Please select a date</p>
+                                </div>
+                                <div><label for="time" class="block text-sm font-medium mb-2">Time *</label><input
+                                        type="time"
+                                        style="border-radius: 15px; background-color: #251d19c7; color: antiquewhite;"
+                                        class="flex h-10 w-full rounded-md border bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm border-destructive"
+                                        id="time" name="time" required="" aria-invalid="true" value=""
+                                        aria-describedby="time-error">
+                                    <p id="time-error" class="text-sm text-destructive mt-1">Please select a time</p>
+                                </div>
+                            </div>
+                            <div><label for="message" class="block text-sm font-medium mb-2">Special Requests
+                                    (Optional)</label> <br><textarea
+                                    class="flex min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                                    id="message" name="message"
+                                    placeholder="Any dietary restrictions or special occasions?" rows="4"
+                                    aria-invalid="false"
+                                    style="width: 500px; height: 60px; border-radius: 15px; background-color: #251d19c7; color: antiquewhite;"></textarea>
+                            </div><button
+                                class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 h-10 px-4 w-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold py-6"
+                                type="submit"
+                                style="width: 500px; height: 60px; margin-top: 15px; border-radius: 25px; background-color: rgba(194, 73, 17, 0.849) !important; color: antiquewhite;">Submit
+                                Reservation Request</button>
+                            <p class="text-sm text-muted-foreground text-center" style="padding-right: 100px;">*
+                                Required fields. We'll confirm your
+                                reservation within 24 hours.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- footer -->
+    <footer
+        style="width:100%; background-color:#251D19; padding:40px 20px; font-family:Arial, sans-serif; color: antiquewhite !important; border-top:1px solid #ddd;">
+        <div
+            style="max-width:1200px; margin:auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start;">
+
+            <!-- Logo / About -->
+            <div style="flex:1 1 250px; margin-bottom:20px;">
+                <h2 style="font-size:22px; margin-bottom:10px; color:chocolate; font-weight: bold;">Guru Darshini</h2>
+                <p style="line-height:1.6; font-size:14px; color:antiquewhite;">
+                    Making every meal a delightful experience with authentic flavors and warm hospitality.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div style="flex:1 1 200px; margin-bottom:20px; ">
+                <h3 style="font-size:16px; margin-bottom:10px; color:antiquewhite;">Quick Links</h3>
+                <ul style="list-style:none; padding:0; margin:0;">
+                    <li><a href="#Home" style="text-decoration:none; color:antiquewhite; font-size:14px;">Home</a></li>
+                    <li><a href="#Menu"
+                            style="text-decoration:none; color:antiquewhite; font-size:14px;">Menu</a></li>
+                    <li><a href="#Gallery" style="text-decoration:none; color:antiquewhite; font-size:14px;">Gallery</a>
+                    </li>
+                    <li><a href="#carouselExampleInterval"
+                            style="text-decoration:none; color:antiquewhite; font-size:14px;">Testimonials</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div style="flex:1 1 200px; margin-bottom:20px;">
+                <h3 style="font-size:16px; margin-bottom:10px; color:antiquewhite;">Contact</h3>
+                <p style="font-size:14px; color:antiquewhite; line-height:1.6;">
+                    📍 Jayanagar, Banglore<br>
+                    📞 +91 1234567890<br>
+                    ✉️ hotelgurudarshin@gmail.com
+                </p>
+            </div>
+            <!-- Social Links -->
+            <div style="flex:1 1 200px; margin-bottom:20px;">
+                <h3 style="font-size:16px; margin-bottom:10px; color:antiquewhite;">Follow Us</h3>
+                <div style="display:flex; gap:10px;">
+                    <a href="#" style="text-decoration:none; font-size:18px; color:antiquewhite;"><img
+                            src="data:image/png;base64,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"
+                            alt="instagram-new"></a>
+                    <a href="#" style="text-decoration:none; font-size:18px; color:antiquewhite;"><svg
+                            xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="45" height="45"
+                            viewBox="0 0 48 48">
+                            <path fill="#0288D1"
+                                d="M42,37c0,2.762-2.238,5-5,5H11c-2.761,0-5-2.238-5-5V11c0-2.762,2.239-5,5-5h26c2.762,0,5,2.238,5,5V37z">
+                            </path>
+                            <path fill="#FFF"
+                                d="M12 19H17V36H12zM14.485 17h-.028C12.965 17 12 15.888 12 14.499 12 13.08 12.995 12 14.514 12c1.521 0 2.458 1.08 2.486 2.499C17 15.887 16.035 17 14.485 17zM36 36h-5v-9.099c0-2.198-1.225-3.698-3.192-3.698-1.501 0-2.313 1.012-2.707 1.99C24.957 25.543 25 26.511 25 27v9h-5V19h5v2.616C25.721 20.5 26.85 19 29.738 19c3.578 0 6.261 2.25 6.261 7.274L36 36 36 36z">
+                            </path>
+                        </svg></a>
+                    <a href="#" style="text-decoration:none; font-size:18px; color:antiquewhite;"><svg
+                            xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="45" height="45"
+                            viewBox="0,0,256,256">
+                            <g fill-opacity="0.9098" fill="#484288" fill-rule="nonzero" stroke="none" stroke-width="1"
+                                stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" stroke-dasharray=""
+                                stroke-dashoffset="0" font-family="none" font-weight="none" font-size="none"
+                                text-anchor="none" style="mix-blend-mode: normal">
+                                <g transform="scale(5.12,5.12)">
+                                    <path
+                                        d="M11,4c-3.866,0 -7,3.134 -7,7v28c0,3.866 3.134,7 7,7h28c3.866,0 7,-3.134 7,-7v-28c0,-3.866 -3.134,-7 -7,-7zM13.08594,13h7.9375l5.63672,8.00977l6.83984,-8.00977h2.5l-8.21094,9.61328l10.125,14.38672h-7.93555l-6.54102,-9.29297l-7.9375,9.29297h-2.5l9.30859,-10.89648zM16.91406,15l14.10742,20h3.06445l-14.10742,-20z">
+                                    </path>
+                                </g>
+                            </g>
+                        </svg></a>
+                    <a href="#" style="text-decoration:none; font-size:18px; color:antiquewhite;"><svg
+                            xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="45" height="45"
+                            viewBox="0 0 48 48">
+                            <path fill="#FF3D00"
+                                d="M43.2,33.9c-0.4,2.1-2.1,3.7-4.2,4c-3.3,0.5-8.8,1.1-15,1.1c-6.1,0-11.6-0.6-15-1.1c-2.1-0.3-3.8-1.9-4.2-4C4.4,31.6,4,28.2,4,24c0-4.2,0.4-7.6,0.8-9.9c0.4-2.1,2.1-3.7,4.2-4C12.3,9.6,17.8,9,24,9c6.2,0,11.6,0.6,15,1.1c2.1,0.3,3.8,1.9,4.2,4c0.4,2.3,0.9,5.7,0.9,9.9C44,28.2,43.6,31.6,43.2,33.9z">
+                            </path>
+                            <path fill="#FFF" d="M20 31L20 17 32 24z"></path>
+                        </svg></a>
+                </div>
+            </div>
+        </div>
+
+        <div
+            style="text-align:center; padding-top:20px; font-size:13px; color:antiquewhite; border-top:1px solid #eee; margin-top:20px;">
+            © 2025 YourBrand. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- JavaScript Section -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script>
+        var slideIndex = 0;
+        var slides = document.getElementsByClassName("testimonial-slide");
+
+        function showSlide(index) {
+            for (var i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slides[index].style.display = "block";
+        }
+
+        function nextTestimonial() {
+            slideIndex = (slideIndex + 1) % slides.length;
+            showSlide(slideIndex);
+        }
+
+        function prevTestimonial() {
+            slideIndex = (slideIndex - 1 + slides.length) % slides.length;
+            showSlide(slideIndex);
+        }
+
+        function autoSlide() {
+            nextTestimonial();
+            setTimeout(autoSlide, 5000); // Change slide every 5s
+        }
+
+        showSlide(slideIndex);
+        autoSlide();
+    </script>
+    <script>
+        const dishes = [
+            { src: "Gallery_Images_1.png", },
+            { src: "Gallery_Images_2.png", },
+            { src: "Gallery_Images_3.png", },
+            { src: "Gallery_Images_4.png", },
+            { src: "Gallery_Images_5.png", },
+            { src: "Gallery_Images_6.png", },
+            { src: "Gallery_Images_7.png", },
+            { src: "Gallery_Images_8.png", },
+            { src: "Gallery_Images_9.png", }
+        ];
+        let currentIndex = 0;
+
+        function openLightbox(index) {
+            currentIndex = index;
+            const lightbox = document.getElementById("lightbox");
+            const img = document.getElementById("lightbox-img");
+            const caption = document.getElementById("lightbox-caption");
+            img.src = dishes[currentIndex].src;
+            // caption.innerText = dishes[currentIndex].caption;
+            lightbox.style.display = "block";
+        }
+
+        function closeLightbox() {
+            document.getElementById("lightbox").style.display = "none";
+        }
+
+        function changeSlide(direction) {
+            currentIndex = (currentIndex + direction + dishes.length) % dishes.length;
+            const img = document.getElementById("lightbox-img");
+            const caption = document.getElementById("lightbox-caption");
+            img.style.opacity = 0;
+            setTimeout(() => {
+                img.src = dishes[currentIndex].src;
+                // caption.innerText = dishes[currentIndex].caption;
+                img.style.opacity = 1;
+            }, 200);
+        }
+    </script>
+    <!-- For active link highlight -->
+    <script>
+        // get all nav links
+        const navLinks = document.querySelectorAll('.nav-links0 .nav-item .nav-link');
+
+        function onScroll() {
+            const scrollPos = window.scrollY || document.documentElement.scrollTop;
+
+            navLinks.forEach(link => {
+                const section = document.querySelector(link.getAttribute('href'));
+                if (!section) return;
+
+                const offsetTop = section.offsetTop - 100; // adjust offset for your fixed nav height
+                const offsetBottom = offsetTop + section.offsetHeight;
+
+                if (scrollPos >= offsetTop && scrollPos < offsetBottom) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', onScroll);
+
+    </script>
+    <script>
+        /* Dark/Light Mode Toggle Script */
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggleButton = document.getElementById('theme-toggle');
+            const body = document.body;
+            const themeIcon = document.getElementById('theme-icon'); // The image in your button
+
+            // Check for saved preference or system preference
+            const storedTheme = localStorage.getItem('theme');
+            const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+
+            if (storedTheme === 'light' || (!storedTheme && prefersLight)) {
+                body.classList.add('light-mode');
+                updateIcon('moon'); // Assuming your icon is a day/night toggle, start with moon
+            } else {
+                updateIcon('sun'); // Start with sun
+            }
+
+            // Function to update the icon based on the current mode
+            function updateIcon(mode) {
+                // You'll need two separate SVG files or an icon that changes based on the mode.
+                // For simplicity, I'm assuming 'day-and-night.svg' is a good universal icon.
+                // If you want a specific sun/moon icon:
+                if (mode === 'sun') {
+                    // Light mode is currently active (sun icon tells user to switch to dark)
+                    // themeIcon.src = 'sun-icon.svg'; 
+                    themeIcon.title = 'Switch to Dark Mode';
+                } else {
+                    // Dark mode is currently active (moon icon tells user to switch to light)
+                    // themeIcon.src = 'moon-icon.svg'; 
+                    themeIcon.title = 'Switch to Light Mode';
+                }
+            }
+
+
+            toggleButton.addEventListener('click', () => {
+                // Toggle the 'light-mode' class on the body
+                body.classList.toggle('light-mode');
+
+                // Update the localStorage preference
+                if (body.classList.contains('light-mode')) {
+                    localStorage.setItem('theme', 'light');
+                    updateIcon('moon');
+                } else {
+                    localStorage.setItem('theme', 'dark');
+                    updateIcon('sun');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
